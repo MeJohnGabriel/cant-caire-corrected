@@ -217,7 +217,7 @@ export function useGame<T extends BaseChallenge>(
       );
 
       //BUG : const isCorrect = true;
-      //CORRECTED
+      //CORRECTED - JUST TO MARK COMMIT
       const isCorrect = side === correctSide;
 
       trackEvent("challenge-answered", {
